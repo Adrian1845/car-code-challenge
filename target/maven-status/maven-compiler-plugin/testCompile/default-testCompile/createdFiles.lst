@@ -1,0 +1,10 @@
+com\challenge\hotel\domain\service\SearchServiceTest.class
+com\challenge\hotel\infrastructure\adapter\input\rest\SearchControllerTest.class
+com\challenge\hotel\infrastructure\adapter\input\messaging\KafkaConsumerTest.class
+com\challenge\hotel\domain\model\SearchTest.class
+com\challenge\hotel\infrastructure\adapter\output\messaging\KafkaProducerTest.class
+com\challenge\hotel\infrastructure\adapter\output\persistence\PostgresAdapterTest.class
+com\challenge\hotel\HotelApplicationTest.class
+com\challenge\hotel\domain\model\SearchIdTest.class
+com\challenge\hotel\domain\port\input\SearchResultTest.class
+com\challenge\hotel\infrastructure\adapter\input\rest\GlobalExceptionHandlerTest.class

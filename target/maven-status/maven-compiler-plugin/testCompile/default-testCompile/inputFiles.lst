@@ -1,0 +1,10 @@
+E:\Java\avoris-challenge-Adrian-Fernandez-Bermejo\src\test\java\com\challenge\hotel\domain\model\SearchIdTest.java
+E:\Java\avoris-challenge-Adrian-Fernandez-Bermejo\src\test\java\com\challenge\hotel\domain\model\SearchTest.java
+E:\Java\avoris-challenge-Adrian-Fernandez-Bermejo\src\test\java\com\challenge\hotel\domain\port\input\SearchResultTest.java
+E:\Java\avoris-challenge-Adrian-Fernandez-Bermejo\src\test\java\com\challenge\hotel\domain\service\SearchServiceTest.java
+E:\Java\avoris-challenge-Adrian-Fernandez-Bermejo\src\test\java\com\challenge\hotel\HotelApplicationTest.java
+E:\Java\avoris-challenge-Adrian-Fernandez-Bermejo\src\test\java\com\challenge\hotel\infrastructure\adapter\input\messaging\KafkaConsumerTest.java
+E:\Java\avoris-challenge-Adrian-Fernandez-Bermejo\src\test\java\com\challenge\hotel\infrastructure\adapter\input\rest\GlobalExceptionHandlerTest.java
+E:\Java\avoris-challenge-Adrian-Fernandez-Bermejo\src\test\java\com\challenge\hotel\infrastructure\adapter\input\rest\SearchControllerTest.java
+E:\Java\avoris-challenge-Adrian-Fernandez-Bermejo\src\test\java\com\challenge\hotel\infrastructure\adapter\output\messaging\KafkaProducerTest.java
+E:\Java\avoris-challenge-Adrian-Fernandez-Bermejo\src\test\java\com\challenge\hotel\infrastructure\adapter\output\persistence\PostgresAdapterTest.java
